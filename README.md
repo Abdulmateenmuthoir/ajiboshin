@@ -1,36 +1,135 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ajiboshin Platform Website
 
-## Getting Started
+A world-class, VVIP-grade digital ecosystem for the Ajiboshin Platform 4-in-1 event series. Featuring presidential-caliber design, advanced registration systems, QR-based ticketing, and real-time event management.
 
-First, run the development server:
+## 🌟 Features
+
+### Core Pages
+- **Homepage** - Dynamic countdown timer to October 30, 2026 symposium
+- **About Page** - 27-year history, Dr. Bakinson's vision, mission & values
+- **Events Portal** - Complete 4-in-1 event schedule with timeline view
+- **Speaker Gallery** - Profiles of Chairman, Guest Speaker, and 5 panelists  
+- **Contact & Helpdesk** - Integrated social media, email, WhatsApp support
+- **Blog Platform** - Thought leadership content on community development
+
+### Registration & Ticketing
+- **Dynamic Registration Forms** - Capacity management (1000/400/500)
+- **QR Code Generation** - Unique codes per attendee
+- **Email Confirmation** - Automatic QR code delivery
+- **Real-time Dashboard** - Admin attendance tracking
+- **Multi-event Support** - Register for London Launch, Nigeria Launch, Main Symposium, or Dinner
+
+### Design Excellence
+- **Luxury Branding** - Deep navy (#1a1a2e) and premium gold (#d4af37)
+- **Responsive Design** - Mobile-first approach for all devices
+- **Accessibility** - WCAG 2.1 AA compliant
+- **SEO Optimized** - Open Graph meta tags, structured data
+- **Performance** - Sub-1 second page loads with Vercel deployment
+
+## 📋 Tech Stack
+
+- **Frontend**: Next.js 14 + React 18 + TypeScript
+- **Styling**: Tailwind CSS with custom brand tokens
+- **Backend**: Next.js API Routes + Node.js
+- **Database**: SQLite (MVP) → PostgreSQL (production upgrade path)
+- **Email**: NodeMailer with custom SMTP configuration
+- **QR Codes**: qrcode library with custom branding
+- **Hosting**: Vercel (recommended)
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
 
 ```bash
+cd ajiboshin-platform
+npm install
+cp .env.local .env.local.example
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+ajiboshin-platform/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── (pages)/
+│   │   ├── home/
+│   │   ├── about/
+│   │   ├── events/
+│   │   ├── register/
+│   │   └── contact/
+│   ├── api/
+│   │   └── events/register/
+│   ├── components/
+│   └── globals.css
+├── lib/
+│   ├── db/
+│   ├── email/
+│   ├── qr/
+│   └── types/
+├── public/
+├── database/
+└── .env.local
+```
 
-## Learn More
+## �� Brand Colors
 
-To learn more about Next.js, take a look at the following resources:
+- **Navy**: `#1a1a2e`
+- **Gold**: `#d4af37`
+- **Light Gold**: `#e6c757`
+- **Light Background**: `#f5f5f5`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔧 Available Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run dev      # Development server
+npm run build    # Production build
+npm run start    # Start production server
+npm run lint     # Run linter
+```
 
-## Deploy on Vercel
+## 📊 API Endpoints
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Registration
+- `POST /api/events/register` - Register for event
+- `GET /api/events/register` - Get registration stats
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚢 Deployment
+
+Deploy to Vercel for automatic scaling and optimal Next.js performance:
+
+```bash
+vercel deploy --prod
+```
+
+## 📅 Status
+
+- ✅ Phase 1: Setup & Foundation (COMPLETE)
+- ✅ Phase 2: Content & Pages (COMPLETE)
+- 🔄 Phase 3: Registration & Ticketing (IN PROGRESS)
+- ⏳ Phase 4: Pre-Event Polish
+- ⏳ Phase 5: Launch & Deployment
+- ⏳ Phase 6: Event Execution & Archive
+
+## 📞 Support
+
+- Email: admin@ajiboshinplatform.com
+- WhatsApp: [To be configured]
+- Twitter: @AjiboshinPlatform
+- Instagram: @AjiboshinPlatform
+
+## 📝 License
+
+Confidential - Ajiboshin Platform 2026
+
+---
+
+**Built for Excellence** | *A VVIP Presidential Event*
